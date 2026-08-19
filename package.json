@@ -1,0 +1,11 @@
+{
+  "name": "@skill-of/totp-generation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Generate TOTP codes from an age-encrypted seed vault, without leaking the seed. Contract captured from SKILL-OF/github-headless-login#1's get_totp().",
+  "license": "MIT",
+  "dependencies": {
+    "otplib": "^13.4.1"
+  }
+}
